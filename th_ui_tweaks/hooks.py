@@ -5,6 +5,9 @@ app_description = "Small tweaks to the UI of ERPNext"
 app_email = "joseph@truckhardware.ca"
 app_license = "mit"
 
+app_include_js = "/assets/th_ui_tweaks/js/collapse_activity.js"
+app_include_js = "/assets/th_ui_tweaks/js/date_display_override.js"
+
 # Apps
 # ------------------
 
